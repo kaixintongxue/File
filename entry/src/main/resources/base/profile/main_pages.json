@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/FileUpload",
+    "pages/Sender",
+    "pages/Receiver",
+    "pages/FileList"
+  ]
+}
