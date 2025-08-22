@@ -1,9 +1,17 @@
 {
   "src": [
     "pages/Index",
-    "pages/FileUpload",
-    "pages/Sender",
-    "pages/Receiver",
-    "pages/FileList"
+    "pages/PhotoPage",
+    "pages/PhotoPreviewPage",
+    "pages/VideoPage",
+    "pages/DocumentPage",
+    "pages/AudioPage",
+    "pages/PlayVideoPage",
+    "pages/PackagePage",
+    "pages/PicturePreviewPage",
+    "pages/MemoryPage",
+    "pages/AdvertisingPage",
+    "pages/Page",
+    "pages/InitializationPage"
   ]
 }

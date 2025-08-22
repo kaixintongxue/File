@@ -2,43 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "module description"
+      "value": "文件管理工具"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "description"
+      "value": "文件管理工具"
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
-    },
-    {
-      "name": "location",
-      "value": "获取位置信息"
-    },
-    {
-      "name": "find",
-      "value": "查找"
-    },
-    {
-      "name": "wifi_info",
-      "value": "获取Wi-Fi信息用于P2P设备发现和连接"
-    },
-    {
-      "name": "wifi_set",
-      "value": "设置Wi-Fi配置用于P2P连接管理"
-    },
-    {
-      "name": "wifi_manage",
-      "value": "管理Wi-Fi连接"
-    },
-    {
-      "name": "read_media",
-      "value": "读取媒体文件"
-    },
-    {
-      "name": "write_media",
-      "value": "写入媒体文件"
+      "value": "文件管理工具"
     }
   ]
 }

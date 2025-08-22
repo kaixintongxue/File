@@ -1,49 +1,53 @@
 {
   "ohos-module-entry": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "/Users/machenchen/workSpace/File/entry/build",
+    "MODULE_BUILD_DIR": "E:\\File\\entry\\build",
+    "DEPENDENCY_INFO": {
+      "@ibestservices/ucharts": "E:\\File\\oh_modules\\.ohpm\\@ibestservices+ucharts@1.0.5\\oh_modules\\@ibestservices\\ucharts",
+      "@q/harmony-utils": "E:\\File\\oh_modules\\.ohpm\\@q+harmony-utils@1.0.1\\oh_modules\\@q\\harmony-utils"
+    },
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "/Users/machenchen/workSpace/File/entry/src/main",
+        "SOURCE_ROOT": "E:\\File\\entry\\src\\main",
         "RESOURCES_PATH": [
-          "/Users/machenchen/workSpace/File/entry/src/main/resources"
+          "E:\\File\\entry\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "/Users/machenchen/workSpace/File/entry/build/default/outputs/default",
-          "INTERMEDIA_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates",
-          "JS_ASSETS_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader_out/default",
-          "JS_LITE_ASSETS_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader_out_lite/default",
-          "RES_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/res/default",
-          "RES_PROFILE_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/res/default/resources/base/profile",
-          "ETS_SUPER_VISUAL_PATH": "/Users/machenchen/workSpace/File/entry/build/default/cache/default/default@CompileArkTS/esmodule",
-          "JS_SUPER_VISUAL_PATH": "/Users/machenchen/workSpace/File/entry/build/default/cache/default/default@CompileJS/jsbundle",
-          "WORKER_LOADER": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader/default/loader.json",
-          "MANIFEST_JSON": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/manifest/default",
-          "OUTPUT_METADATA_JSON": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/hap_metadata/default/output_metadata.json",
-          "SOURCE_MAP_DIR": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/source_map/default"
+          "OUTPUT_PATH": "E:\\File\\entry\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "E:\\File\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "E:\\File\\entry\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "E:\\File\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "E:\\File\\entry\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "E:\\File\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "E:\\File\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "E:\\File\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "E:\\File\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "E:\\File\\entry\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "E:\\File\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "E:\\File\\entry\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "/Users/machenchen/workSpace/File/entry/src/ohosTest",
+        "SOURCE_ROOT": "E:\\File\\entry\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "/Users/machenchen/workSpace/File/entry/src/ohosTest/resources"
+          "E:\\File\\entry\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "/Users/machenchen/workSpace/File/entry/build/default/outputs/ohosTest",
-          "INTERMEDIA_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates",
-          "JS_ASSETS_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader_out/ohosTest",
-          "JS_LITE_ASSETS_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader_out_lite/ohosTest",
-          "RES_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/res/ohosTest",
-          "RES_PROFILE_PATH": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/res/ohosTest/resources/base/profile",
-          "ETS_SUPER_VISUAL_PATH": "/Users/machenchen/workSpace/File/entry/build/default/cache/ohosTest/ohosTest@OhosTestCompileArkTS/esmodule",
-          "JS_SUPER_VISUAL_PATH": "/Users/machenchen/workSpace/File/entry/build/default/cache/ohosTest/ohosTest@OhosTestCompileJS/jsbundle",
-          "WORKER_LOADER": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/loader/ohosTest/loader.json",
-          "MANIFEST_JSON": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/manifest/ohosTest",
-          "OUTPUT_METADATA_JSON": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/hap_metadata/ohosTest/output_metadata.json",
-          "SOURCE_MAP_DIR": "/Users/machenchen/workSpace/File/entry/build/default/intermediates/source_map/ohosTest"
+          "OUTPUT_PATH": "E:\\File\\entry\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "E:\\File\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "E:\\File\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "E:\\File\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "E:\\File\\entry\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "E:\\File\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "E:\\File\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "E:\\File\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "E:\\File\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "E:\\File\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "E:\\File\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "E:\\File\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -98,15 +102,15 @@
   },
   "ohos-project": {
     "SELECT_PRODUCT_NAME": "default",
-    "MODULE_BUILD_DIR": "/Users/machenchen/workSpace/File/build",
-    "BUNDLE_NAME": "com.music.P2P",
+    "MODULE_BUILD_DIR": "E:\\File\\build",
+    "BUNDLE_NAME": "com.haier.uhome.uplus.myapplication",
     "BUILD_PATH": {
-      "OUTPUT_PATH": "/Users/machenchen/workSpace/File/build/outputs/default"
+      "OUTPUT_PATH": "E:\\File\\build\\outputs\\default"
     },
     "MODULES": [
       {
         "name": "entry",
-        "srcPath": "/Users/machenchen/workSpace/File/entry",
+        "srcPath": "E:\\File\\entry",
         "targets": [
           {
             "name": "default",
@@ -115,7 +119,7 @@
             ]
           }
         ],
-        "belongProjectPath": "/Users/machenchen/workSpace/File"
+        "belongProjectPath": "E:\\File"
       }
     ],
     "PROFILE_OPT": {
@@ -125,13 +129,13 @@
             "name": "default",
             "type": "HarmonyOS",
             "material": {
-              "certpath": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.cer",
+              "certpath": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.cer",
               "keyAlias": "debugKey",
-              "keyPassword": "0000001BBFE2935313AA19138831D40D72DF7B23B7E19192C7BAC13A2D60577EC2AAED8BCA1AD213D0CDE4",
-              "profile": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.p7b",
+              "keyPassword": "0000001B57267F5A352A1F8A3DF55B2B53C3A09D28652059FD2A0C06147A0EFBA356C5021D89BC42679B3F",
+              "profile": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p7b",
               "signAlg": "SHA256withECDSA",
-              "storeFile": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.p12",
-              "storePassword": "0000001B8EEC4CAF327807B9FB294B248D056A275A41B2B1D38A6EB0CAB83CB35732F1CEFD48685C99B158"
+              "storeFile": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p12",
+              "storePassword": "0000001BC672F8764D07D6949608D26FFDAC8B23860F4CCA24013A8CA7015D081DBFD7D101896C51AF784C"
             }
           }
         ],
@@ -139,8 +143,8 @@
           {
             "name": "default",
             "signingConfig": "default",
-            "targetSdkVersion": "5.1.1(19)",
-            "compatibleSdkVersion": "5.0.3(15)",
+            "targetSdkVersion": "5.0.5(17)",
+            "compatibleSdkVersion": "5.0.5(17)",
             "runtimeOS": "HarmonyOS",
             "buildOption": {
               "strictMode": {
@@ -180,7 +184,7 @@
       "hvigor.keepDependency": true
     },
     "OVERALL_PROJECT_PATHS": [
-      "/Users/machenchen/workSpace/File"
+      "E:\\File"
     ],
     "BUILD_CACHE_DIR": ""
   },

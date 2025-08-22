@@ -1,4 +1,0 @@
-string page_show 0x02000000
-media appBack_img 0x02000001
-media demo 0x02000002
-media nav_bg 0x02000003

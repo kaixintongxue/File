@@ -11,13 +11,13 @@
     ".": {
       "name": "",
       "dependencies": {
-        "@pura/harmony-utils": {
-          "specifier": "^1.3.6",
-          "version": "1.3.6"
+        "@ibestservices/ucharts": {
+          "specifier": "^1.0.5",
+          "version": "1.0.5"
         },
-        "ohpm_king_custom_navtion": {
-          "specifier": "^1.2.2",
-          "version": "1.2.2"
+        "@q/harmony-utils": {
+          "specifier": "^1.0.1",
+          "version": "1.0.1"
         }
       },
       "devDependencies": {
@@ -42,18 +42,29 @@
     }
   },
   "packages": {
-    "@pura/harmony-utils@1.3.6": {
-      "integrity": "sha512-o5iGZcA6EPw69AUlL3SvvSjzfpAUJOtYkRwJoBCrjWuBST5JXQe98m27EIy2psDj+MOYTkLLoSudHCBEsbwQgg==",
-      "storePath": "oh_modules/.ohpm/@pura+harmony-utils@1.3.6",
+    "@ibestservices/ucharts@1.0.5": {
+      "integrity": "sha512-C/A2+iCrz/o+9D5IkinXvhutNRTRGind7B9K/lCrmsi2Sv1FwuYJbLLIxUSpKIDuT0HUFwl+ro9lkoBSUmzq3w==",
+      "storePath": "oh_modules/.ohpm/@ibestservices+ucharts@1.0.5",
       "dependencies": {},
       "dynamicDependencies": {},
       "dev": false,
       "dynamic": false,
       "maskedByOverrideDependencyMap": false
     },
-    "ohpm_king_custom_navtion@1.2.2": {
-      "integrity": "sha512-pG1uzIjJYoAJOc/sr9LITKEIVYmmScbBeMk9vfsAQs6E4cEpXee0tB+7PV7L8+jxg5+DdehapMr8KPDA14PwKA==",
-      "storePath": "oh_modules/.ohpm/ohpm_king_custom_navtion@1.2.2",
+    "@q/harmony-utils@1.0.1": {
+      "integrity": "sha512-dZh5eIi5DnCsIjcGz+NX6e/hmK30mA54qqG6CWYA0K9N9uahOYteXi3XY6SAhK8jFqs+4xwZjXSvo8PVHu3mmw==",
+      "storePath": "oh_modules/.ohpm/@q+harmony-utils@1.0.1",
+      "dependencies": {
+        "class-transformer": "0.5.1"
+      },
+      "dynamicDependencies": {},
+      "dev": false,
+      "dynamic": false,
+      "maskedByOverrideDependencyMap": false
+    },
+    "class-transformer@0.5.1": {
+      "integrity": "sha512-SQa1Ws6hUbfC98vKGxZH3KFY0Y1lm5Zm0SY8XX9zbK7FJCyVEac3ATW0RIpwzW+oOfmHE5PMPufDG9hCfoEOMw==",
+      "storePath": "oh_modules/.ohpm/class-transformer@0.5.1",
       "dependencies": {},
       "dynamicDependencies": {},
       "dev": false,

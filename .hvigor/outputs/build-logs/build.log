@@ -1,131 +1,1850 @@
-[2025-08-22T14:30:11.020] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
-[2025-08-22T14:30:11.192] [DEBUG] debug-file - Hvigor init with startParameters:{
+[2025-08-22T15:01:54.337] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2025-08-22T15:01:54.338] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:01:54.339] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo pre-execution cost: 2 ms .
+[2025-08-22T15:01:54.340] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.09597015380859375
+[2025-08-22T15:01:54.340] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+[2025-08-22T15:01:54.345] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.345] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.350] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2025-08-22T15:01:54.353] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'Z:\ZIP\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2025-08-22T15:01:54.354] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 2 ms .
+[2025-08-22T15:01:54.354] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.354] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.355] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.11080169677734375
+[2025-08-22T15:01:54.355] [DEBUG] debug-file - runTaskFromQueue task cost before running: 894 ms 
+[2025-08-22T15:01:54.363] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 5 ms 
+[2025-08-22T15:01:54.381] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.381] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.384] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2025-08-22T15:01:54.385] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.385] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.387] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.0386810302734375
+[2025-08-22T15:01:54.387] [DEBUG] debug-file - runTaskFromQueue task cost before running: 926 ms 
+[2025-08-22T15:01:54.388] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 4 ms 
+[2025-08-22T15:01:54.395] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.396] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.398] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2025-08-22T15:01:54.410] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 7 ms .
+[2025-08-22T15:01:54.410] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.16119384765625
+[2025-08-22T15:01:54.413] [INFO] debug-file - UP-TO-DATE :entry:default@MakePackInfo...  
+[2025-08-22T15:01:54.420] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.420] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.426] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2025-08-22T15:01:54.427] [DEBUG] debug-file - File: 'Z:\ZIP\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2025-08-22T15:01:54.430] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 4 ms 
+[2025-08-22T15:01:54.481] [DEBUG] debug-file - entry:default@SyscapTransform is not up-to-date, since the output file 'Z:\ZIP\entry\build\default\intermediates\syscap\default\rpcid.sc' does not exist.
+[2025-08-22T15:01:54.481] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 51 ms .
+[2025-08-22T15:01:54.482] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.482] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.482] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.1915740966796875
+[2025-08-22T15:01:54.483] [DEBUG] debug-file - runTaskFromQueue task cost before running: 1 s 21 ms 
+[2025-08-22T15:01:54.483] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 57 ms 
+[2025-08-22T15:01:54.487] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.487] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.490] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2025-08-22T15:01:54.494] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 2 ms .
+[2025-08-22T15:01:54.494] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 0.13986968994140625
+[2025-08-22T15:01:54.495] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessProfile...  
+[2025-08-22T15:01:54.498] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.498] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.502] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2025-08-22T15:01:54.510] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 6 ms .
+[2025-08-22T15:01:54.511] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.2364959716796875
+[2025-08-22T15:01:54.514] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessRouterMap...  
+[2025-08-22T15:01:54.519] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.519] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.521] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2025-08-22T15:01:54.522] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.522] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.525] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.05406951904296875
+[2025-08-22T15:01:54.525] [DEBUG] debug-file - runTaskFromQueue task cost before running: 1 s 64 ms 
+[2025-08-22T15:01:54.527] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 4 ms 
+[2025-08-22T15:01:54.531] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.532] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.535] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2025-08-22T15:01:54.544] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2025-08-22T15:01:54.548] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 3 ms .
+[2025-08-22T15:01:54.548] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.1513671875
+[2025-08-22T15:01:54.554] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2025-08-22T15:01:54.557] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.557] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.564] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2025-08-22T15:01:54.590] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 13 ms .
+[2025-08-22T15:01:54.590] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 1.114166259765625
+[2025-08-22T15:01:54.597] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateLoaderJson...  
+[2025-08-22T15:01:54.600] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.600] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.602] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2025-08-22T15:01:54.611] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 2 ms .
+[2025-08-22T15:01:54.611] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.2776336669921875
+[2025-08-22T15:01:54.612] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2025-08-22T15:01:54.616] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.616] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.618] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2025-08-22T15:01:54.623] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2025-08-22T15:01:54.631] [DEBUG] debug-file - entry:default@CompileResource is not up-to-date, since the input file 'Z:\ZIP\entry\src\main\resources' has been changed.
+[2025-08-22T15:01:54.631] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 7 ms .
+[2025-08-22T15:01:54.672] [DEBUG] debug-file - Use tool [C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\restool.exe]
+ [
+  'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\restool.exe',
+  '-l',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2025-08-22T15:01:54.677] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 215715840,
+  heapTotal: 159776768,
+  heapUsed: 135686736,
+  external: 3337323,
+  arrayBuffers: 331113
+} os memoryUsage :13.306812286376953
+[2025-08-22T15:01:54.879] [DEBUG] debug-file - Info: thread pool is started
+
+[2025-08-22T15:01:54.881] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+Info: thread pool is started
+Info: thread pool is stopped
+Info: GenericCompiler::CompileFiles
+Info: thread pool is started
+
+[2025-08-22T15:01:54.885] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2025-08-22T15:01:54.886] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+Info: thread pool is started
+
+[2025-08-22T15:01:54.887] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2025-08-22T15:01:54.889] [DEBUG] debug-file - Warning: 'page_text_font_size' conflict, first declared.
+at Z:\ZIP\entry\src\main\resources\base\element\float.json
+but declared again.
+at Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts\src\main\resources\base\element\float.json
+
+[2025-08-22T15:01:54.891] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2025-08-22T15:01:54.892] [DEBUG] debug-file - Info: thread pool is started
+
+[2025-08-22T15:01:54.893] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2025-08-22T15:01:54.894] [DEBUG] debug-file - Warning: 'page_show' conflict, first declared.
+at Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts\src\main\resources\base\element\string.json
+but declared again.
+at Z:\ZIP\entry\build\default\intermediates\res\default\resource_str\base\element\string.json
+Warning: 'lib_name' conflict, first declared.
+at Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\resources\base\element\string.json
+but declared again.
+at Z:\ZIP\entry\build\default\intermediates\res\default\resource_str\base\element\string.json
+Warning: 'lib_name' conflict, first declared.
+at Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\resources\en_US\element\string.json
+but declared again.
+at Z:\ZIP\entry\build\default\intermediates\res\default\resource_str\en_US\element\string.json
+Warning: 'lib_name' conflict, first declared.
+at Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\resources\zh_CN\element\string.json
+but declared again.
+at Z:\ZIP\entry\build\default\intermediates\res\default\resource_str\zh_CN\element\string.json
+
+[2025-08-22T15:01:54.900] [DEBUG] debug-file - 08-22 15:01:54.901 32296 29628 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+08-22 15:01:54.901 32296 29628 E C01400/ImageTranscoderUtils: ImageFilter IN Z:\ZIP\AppScope\resources\base\media\drop.png
+
+[2025-08-22T15:01:54.909] [DEBUG] debug-file - 08-22 15:01:54.909 32296 29628 E C01400/ImageTranscoder: TranscodeSLR Only zoom-out is supported.
+
+[2025-08-22T15:01:54.909] [DEBUG] debug-file - Warning: ScaleImage failed, error message: INVALID_PARAMETERS, file path = Z:\ZIP\AppScope\resources\base\media\drop.png
+
+[2025-08-22T15:01:54.910] [DEBUG] debug-file - Info: can't scale media json file.
+
+[2025-08-22T15:01:54.912] [DEBUG] debug-file - Warning: Z:\ZIP\AppScope\resources\base\media\layered_image.json is not png format
+
+[2025-08-22T15:01:54.913] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2025-08-22T15:01:54.914] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2025-08-22T15:01:54.979] [DEBUG] debug-file - astcenc customized so is not be opened when dlclose!
+
+[2025-08-22T15:01:54.988] [DEBUG] debug-file - entry : default@CompileResource cost memory -1.9323501586914062
+[2025-08-22T15:01:54.989] [DEBUG] debug-file - runTaskFromQueue task cost before running: 1 s 527 ms 
+[2025-08-22T15:01:54.990] [INFO] debug-file - Finished :entry:default@CompileResource... after 366 ms 
+[2025-08-22T15:01:54.993] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:54.994] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:54.998] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2025-08-22T15:01:54.998] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:01:55.000] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 2 ms .
+[2025-08-22T15:01:55.000] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.07355499267578125
+[2025-08-22T15:01:55.000] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2025-08-22T15:01:55.004] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:55.004] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:55.010] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2025-08-22T15:01:55.044] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\intermediates\res\default\ResourceTable.txt' has been changed.
+[2025-08-22T15:01:55.044] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 23 ms .
+[2025-08-22T15:01:55.066] [DEBUG] debug-file - build config:
+[2025-08-22T15:01:55.067] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'Z:\\ZIP\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  watchMode: 'false',
+  aceProfilePath: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader',
+  modulePath: 'Z:\\ZIP\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: true,
+  projectTopDir: 'Z:\\ZIP',
+  compileSdkVersion: 17,
+  compatibleSdkVersion: 17,
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***n',
+  etsLoaderVersion: '5.0.5.165',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'Z:\\ZIP\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: 'fd2119a8ba3a5574a60d2745e60fa04d',
+  externalApiPaths: [
+    'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\hms\\ets'
+  ],
+  compilerTypes: undefined,
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'Z:\\ZIP\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 17,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  buildDir: 'Z:\\ZIP\\entry\\build',
+  deviceTypes: [ 'phone', 'tablet', '2in1' ],
+  useNormalizedOHMUrl: true,
+  pkgContextInfo: {
+    '@ibestservices/ucharts': {
+      packageName: '@ibestservices/ucharts',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.5',
+      entryPath: 'Index',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@q/harmony-utils': {
+      packageName: '@q/harmony-utils',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.1',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.21',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    'class-transformer': {
+      packageName: 'class-transformer',
+      bundleName: '*****',
+      moduleName: '',
+      version: '0.5.1',
+      entryPath: 'esm5/index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: true,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'Z:\\ZIP' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  autoLazyImport: undefined,
+  allowEmptyBundleName: false,
+  singleFileEmit: false,
+  arkCompileCachePath: 'Z:\\ZIP\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule',
+  reExportCheckMode: 'noCheck',
+  aceModuleJsonPath: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '20638f71f05b8b1b287e50fabd479b29',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:17:5.0.5.165:Release',
+  aceModuleRoot: 'Z:\\ZIP\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'Z:\\ZIP\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'Z:\\ZIP\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    '@ibestservices/ucharts': {
+      pkgRoot: 'Z:\\ZIP\\oh_modules\\.ohpm\\@ibestservices+ucharts@1.0.5\\oh_modules\\@ibestservices\\ucharts',
+      pkgName: '@ibestservices/ucharts',
+      sourceRoots: [Array]
+    },
+    '@q/harmony-utils': {
+      pkgRoot: 'Z:\\ZIP\\oh_modules\\.ohpm\\@q+harmony-utils@1.0.1\\oh_modules\\@q\\harmony-utils',
+      pkgName: '@q/harmony-utils',
+      sourceRoots: undefined
+    },
+    entry: {
+      pkgRoot: 'Z:\\ZIP\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'Z:\\ZIP\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry\\src\\ohosTest': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP': {
+      moduleName: 'ZIP',
+      modulePkgPath: 'Z:\\ZIP',
+      belongProjectPath: 'Z:\\ZIP'
+    }
+  },
+  pkgJsonFileHash: 'b186638291941c0e32f002fe37b1263e',
+  allModulePaths: [ 'Z:\\ZIP\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  compileBlockPkg: [ '@ibestservices/ucharts' ],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: 'Z:\\ZIP\\entry\\src\\mock\\mock-config.json5',
+    mockConfigKey2ModuleInfo: {}
+  },
+  copyCodeResourceEnable: true,
+  copyCodeResourceExcludes: [],
+  uiTransformOptimization: false,
+  otherPaths: {
+    '@ibestservices/ucharts/*': [
+      '..\\..\\..\\..\\oh_modules\\.ohpm\\@ibestservices+ucharts@1.0.5\\oh_modules\\@ibestservices\\ucharts\\src\\main\\*'
+    ],
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2025-08-22T15:01:55.068] [DEBUG] debug-file - Compile arkts with external api path: C:\Program Files\Huawei\DevEco Studio\sdk\default\hms\ets
+[2025-08-22T15:01:55.070] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2025-08-22T15:01:55.073] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[13] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[12] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.074] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.075] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.075] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.075] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2025-08-22T15:01:55.079] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2025-08-22T15:01:55.080] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2025-08-22T15:01:55.080] [DEBUG] debug-file - CopyResources startTime: 23756912155300
+[2025-08-22T15:01:55.080] [DEBUG] debug-file - default@CompileArkTS work[1] is submitted.
+[2025-08-22T15:01:55.083] [DEBUG] debug-file - default@CompileArkTS work[1] is pushed to ready queue.
+[2025-08-22T15:01:55.083] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:01:55.083] [DEBUG] debug-file - Create  resident worker with id: 14.
+[2025-08-22T15:01:55.086] [DEBUG] debug-file - default@CompileArkTS work[1] has been dispatched to worker[14].
+[2025-08-22T15:01:55.086] [DEBUG] debug-file - default@CompileArkTS work[1] is dispatched.
+[2025-08-22T15:01:55.087] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 3.2013626098632812
+[2025-08-22T15:01:55.093] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:55.093] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:55.100] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2025-08-22T15:01:55.105] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.15155792236328125
+[2025-08-22T15:01:55.105] [DEBUG] debug-file - runTaskFromQueue task cost before running: 1 s 644 ms 
+[2025-08-22T15:01:55.105] [INFO] debug-file - Finished :entry:default@BuildJS... after 6 ms 
+[2025-08-22T15:01:55.109] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:01:55.109] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:01:55.113] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2025-08-22T15:01:55.113] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:01:55.115] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 1 ms .
+[2025-08-22T15:01:55.115] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.0851898193359375
+[2025-08-22T15:01:55.115] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2025-08-22T15:01:56.949] [DEBUG] debug-file - worker[14] has one work done.
+[2025-08-22T15:01:56.950] [DEBUG] debug-file - CopyResources is end, endTime: 23758782018300
+[2025-08-22T15:01:56.951] [DEBUG] debug-file - default@CompileArkTS work[1] done.
+[2025-08-22T15:01:56.952] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:02:07.220] [INFO] debug-file - [33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/utils/RouterUtils.ets:10:46
+ Usage of 'ESObject' type is restricted (arkts-limited-esobj)
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/utils/RouterUtils.ets:22:43
+ Usage of 'ESObject' type is restricted (arkts-limited-esobj)
+[39m
+[33mWARN: [33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/StrUtil.ets:217:30
+ 'decodeWithStream' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:165:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:175:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:182:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AppUtil.ets:178:24
+ To use this API, you need to apply for the permissions: ohos.permission.PRIVACY_WINDOW
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AppUtil.ets:261:19
+ The system capacity of this api 'setSpecificSystemBarEnabled' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:96:20
+ The system capacity of this api 'isFoldable' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:111:20
+ The system capacity of this api 'getFoldStatus' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:126:20
+ The system capacity of this api 'getFoldDisplayMode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:135:13
+ The system capacity of this api 'on' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:144:15
+ The system capacity of this api 'off' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:25:16
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:61:33
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:121:33
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:136:35
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:108:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:110:49
+ 'save' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:117:43
+ 'PhotoSaveOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:119:49
+ 'save' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:256:107
+ To use this API, you need to apply for the permissions: ohos.permission.READ_IMAGEVIDEO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:22:23
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:29:23
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:37:32
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:38:44
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:51:32
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:52:44
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:62:33
+ To use this API, you need to apply for the permissions: ohos.permission.GET_WIFI_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:87:31
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:61:24
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:78:36
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:89:26
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:109:26
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:125:28
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:128:30
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:130:30
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PasteboardUtil.ets:50:49
+ To use this API, you need to apply for the permissions: ohos.permission.READ_PASTEBOARD
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PasteboardUtil.ets:84:55
+ To use this API, you need to apply for the permissions: ohos.permission.READ_PASTEBOARD
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:31
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:40
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:49
+ The system capacity of this api 'ALL' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:32:12
+ The system capacity of this api 'scanBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:32:24
+ The system capacity of this api 'startScanForResult' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:29
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:38
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:47
+ The system capacity of this api 'QR_CODE' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:53:12
+ The system capacity of this api 'generateBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:53:28
+ The system capacity of this api 'createBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:64:36
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:65:37
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:67:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:68:36
+ 'select' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:31
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:40
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:49
+ The system capacity of this api 'ALL' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:95:12
+ The system capacity of this api 'detectBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:95:26
+ The system capacity of this api 'decode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ImageUtil.ets:186:24
+ 'packing' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ImageUtil.ets:203:24
+ 'packing' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/WindowUtil.ets:38:38
+ To use this API, you need to apply for the permissions: ohos.permission.SYSTEM_FLOAT_WINDOW
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:66:34
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:67:33
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:69:38
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:70:40
+ 'select' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:84:43
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:85:42
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:87:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:88:38
+ 'select' has been deprecated.
+[39m
+
+[2025-08-22T15:02:07.221] [DEBUG] debug-file - Ark compile task finished.finished time is 23769052415200
+[2025-08-22T15:02:07.221] [DEBUG] debug-file - worker[4] has one work done.
+[2025-08-22T15:02:07.228] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2025-08-22T15:02:07.228] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2025-08-22T15:02:07.231] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 7 s 653 ms 
+[2025-08-22T15:02:07.234] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.234] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - entry:default@GeneratePkgModuleJson is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 1 ms .
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.235] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:07.237] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.11278533935546875
+[2025-08-22T15:02:07.237] [DEBUG] debug-file - runTaskFromQueue task cost before running: 13 s 776 ms 
+[2025-08-22T15:02:07.237] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 3 ms 
+[2025-08-22T15:02:07.240] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.240] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:07.246] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2025-08-22T15:02:07.252] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\intermediates\res\default\module.json' has been changed.
+[2025-08-22T15:02:07.252] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 4 ms .
+[2025-08-22T15:02:07.252] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.252] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:07.254] [DEBUG] debug-file - Use tool [C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'Z:\\ZIP\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'Z:\\ZIP\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--ets-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  '--pkg-context-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader\\default\\pkgContextInfo.json'
+]
+[2025-08-22T15:02:07.255] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2025-08-22T15:02:07.257] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2025-08-22T15:02:07.257] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:02:07.257] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[14].
+[2025-08-22T15:02:07.257] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2025-08-22T15:02:07.262] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.9200592041015625
+[2025-08-22T15:02:07.378] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 683016192,
+  heapTotal: 47964160,
+  heapUsed: 43011784,
+  external: 2115536,
+  arrayBuffers: 64349
+} os memoryUsage :13.666439056396484
+[2025-08-22T15:02:07.953] [DEBUG] debug-file - worker[14] has one work done.
+[2025-08-22T15:02:07.953] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2025-08-22T15:02:07.953] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:02:07.955] [INFO] debug-file - Finished :entry:default@PackageHap... after 594 ms 
+[2025-08-22T15:02:07.957] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.957] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:07.961] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2025-08-22T15:02:07.963] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2025-08-22T15:02:07.963] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 2 ms .
+[2025-08-22T15:02:07.963] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:07.963] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:09.300] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"verify profile success"}
+[2025-08-22T15:02:09.310] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-08-22T15:02:09.704] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"sign app success"}
+[2025-08-22T15:02:09.705] [DEBUG] debug-file - entry : default@SignHap cost memory -8.244033813476562
+[2025-08-22T15:02:09.705] [DEBUG] debug-file - runTaskFromQueue task cost before running: 16 s 244 ms 
+[2025-08-22T15:02:09.706] [INFO] debug-file - Finished :entry:default@SignHap... after 1 s 745 ms 
+[2025-08-22T15:02:09.708] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:09.708] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:09.709] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2025-08-22T15:02:09.714] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:02:09.714] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:02:09.714] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.199188232421875
+[2025-08-22T15:02:09.714] [DEBUG] debug-file - runTaskFromQueue task cost before running: 16 s 253 ms 
+[2025-08-22T15:02:09.715] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 6 ms 
+[2025-08-22T15:02:09.717] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2025-08-22T15:02:09.718] [DEBUG] debug-file - entry : assembleHap cost memory 0.0118408203125
+[2025-08-22T15:02:09.718] [DEBUG] debug-file - runTaskFromQueue task cost before running: 16 s 257 ms 
+[2025-08-22T15:02:09.718] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2025-08-22T15:02:09.731] [DEBUG] debug-file - BUILD SUCCESSFUL in 16 s 270 ms 
+[2025-08-22T15:02:09.733] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\AppScope\app.json5 cache by regenerate.
+[2025-08-22T15:02:09.734] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\entry\src\main\module.json5 cache by regenerate.
+[2025-08-22T15:02:09.735] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\build-profile.json5 cache by regenerate.
+[2025-08-22T15:02:09.735] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\entry\build-profile.json5 cache by regenerate.
+[2025-08-22T15:02:09.736] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\entry\src\main\resources\base\profile\main_pages.json cache from map.
+[2025-08-22T15:02:09.736] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\hvigor\hvigor-config.json5 cache by regenerate.
+[2025-08-22T15:02:09.736] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-08-22T15:02:09.736] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\entry\oh-package.json5 cache by regenerate.
+[2025-08-22T15:02:09.737] [DEBUG] debug-file - Update task entry:default@PreBuild input file:Z:\ZIP\oh-package.json5 cache by regenerate.
+[2025-08-22T15:02:09.737] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:6 ms .
+[2025-08-22T15:02:09.737] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:Z:\ZIP\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2025-08-22T15:02:09.738] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2025-08-22T15:02:09.738] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateMetadata is up-to-date.
+[2025-08-22T15:02:09.738] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MergeProfile is up-to-date.
+[2025-08-22T15:02:09.738] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2025-08-22T15:02:09.738] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgContextInfo is up-to-date.
+[2025-08-22T15:02:09.739] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:Z:\ZIP\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2025-08-22T15:02:09.739] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:2 ms .
+[2025-08-22T15:02:09.740] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MakePackInfo is up-to-date.
+[2025-08-22T15:02:09.740] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2025-08-22T15:02:09.740] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2025-08-22T15:02:09.741] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:Z:\ZIP\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2025-08-22T15:02:09.741] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:2 ms .
+[2025-08-22T15:02:09.744] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessProfile is up-to-date.
+[2025-08-22T15:02:09.744] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessRouterMap is up-to-date.
+[2025-08-22T15:02:09.744] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2025-08-22T15:02:09.744] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateLoaderJson is up-to-date.
+[2025-08-22T15:02:09.744] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2025-08-22T15:02:09.745] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\entry\src\main\resources cache from map.
+[2025-08-22T15:02:09.745] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts\src\main\resources cache by regenerate.
+[2025-08-22T15:02:09.746] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\resources cache by regenerate.
+[2025-08-22T15:02:09.748] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\entry\build\default\intermediates\res\default\resource_str cache by regenerate.
+[2025-08-22T15:02:09.749] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\AppScope\resources cache by regenerate.
+[2025-08-22T15:02:09.751] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\entry\build\default\intermediates\process_profile\default\module.json cache by regenerate.
+[2025-08-22T15:02:09.751] [DEBUG] debug-file - Update task entry:default@CompileResource input file:Z:\ZIP\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2025-08-22T15:02:09.751] [DEBUG] debug-file - Update task entry:default@CompileResource output file:Z:\ZIP\entry\build\default\intermediates\res\default cache.
+[2025-08-22T15:02:09.757] [DEBUG] debug-file - Update task entry:default@CompileResource output file:Z:\ZIP\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2025-08-22T15:02:09.757] [DEBUG] debug-file - Update task entry:default@CompileResource output file:Z:\ZIP\entry\build\default\generated\r\default cache.
+[2025-08-22T15:02:09.758] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:14 ms .
+[2025-08-22T15:02:09.758] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2025-08-22T15:02:09.760] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-08-22T15:02:09.761] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\Index.ets cache by regenerate.
+[2025-08-22T15:02:09.761] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts\src\main\ets cache by regenerate.
+[2025-08-22T15:02:09.767] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\ets cache by regenerate.
+[2025-08-22T15:02:09.771] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\rawfile cache by regenerate.
+[2025-08-22T15:02:09.772] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ResourceTable.txt cache from map.
+[2025-08-22T15:02:09.772] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-08-22T15:02:09.773] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-08-22T15:02:09.773] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\src\main\ets cache by regenerate.
+[2025-08-22T15:02:09.777] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:02:09.777] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-08-22T15:02:09.777] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-08-22T15:02:09.778] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets cache.
+[2025-08-22T15:02:09.778] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:21 ms .
+[2025-08-22T15:02:09.780] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-08-22T15:02:09.781] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\Index.ets cache by regenerate.
+[2025-08-22T15:02:09.781] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\rawfile cache by regenerate.
+[2025-08-22T15:02:09.782] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-08-22T15:02:09.782] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-08-22T15:02:09.783] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-08-22T15:02:09.784] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:02:09.784] [DEBUG] debug-file - Update task entry:default@BuildJS output file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\js cache.
+[2025-08-22T15:02:09.784] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:6 ms .
+[2025-08-22T15:02:09.784] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2025-08-22T15:02:09.785] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:Z:\ZIP\entry\build\default\intermediates\res\default\module.json cache from map.
+[2025-08-22T15:02:09.785] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:Z:\ZIP\entry\build\default\intermediates\package\default\module.json cache.
+[2025-08-22T15:02:09.785] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2025-08-22T15:02:09.786] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-08-22T15:02:09.787] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\module.json cache from map.
+[2025-08-22T15:02:09.787] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2025-08-22T15:02:09.790] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2025-08-22T15:02:09.790] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2025-08-22T15:02:09.790] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2025-08-22T15:02:09.791] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:02:09.791] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-08-22T15:02:09.791] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-08-22T15:02:09.792] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2025-08-22T15:02:09.792] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2025-08-22T15:02:09.792] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2025-08-22T15:02:09.793] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:8 ms .
+[2025-08-22T15:02:09.793] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.cer cache by regenerate.
+[2025-08-22T15:02:09.793] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p7b cache by regenerate.
+[2025-08-22T15:02:09.794] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p12 cache by regenerate.
+[2025-08-22T15:02:09.794] [DEBUG] debug-file - Update task entry:default@SignHap input file:Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2025-08-22T15:02:09.794] [DEBUG] debug-file - Update task entry:default@SignHap output file:Z:\ZIP\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2025-08-22T15:02:09.794] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:2 ms .
+[2025-08-22T15:02:09.796] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-08-22T15:02:09.797] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:Z:\ZIP\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-08-22T15:02:09.797] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:Z:\ZIP\entry\build\default\outputs\default\symbol cache.
+[2025-08-22T15:02:09.797] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:4 ms .
+[2025-08-22T15:02:09.826] [DEBUG] debug-file - Cleanup worker 14.
+[2025-08-22T15:02:09.827] [DEBUG] debug-file - Worker 14 has been cleaned up.
+[2025-08-22T15:02:09.827] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-08-22T15:02:09.827] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-08-22T15:02:09.828] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-08-22T15:02:09.828] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-08-22T15:02:09.836] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-08-22T15:02:09.837] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-08-22T15:02:09.837] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-08-22T15:02:09.838] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-08-22T15:02:09.839] [DEBUG] debug-file - worker[14] exits with exit code 1.
+[2025-08-22T15:03:01.735] [DEBUG] debug-file - session manager: set active socket. socketId=iP6I363EDGksOtjdAAAF
+[2025-08-22T15:03:01.748] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-08-22T15:03:01.782] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-08-22T15:03:01.791] [DEBUG] debug-file - Cache service initialization finished in 9 ms 
+[2025-08-22T15:03:01.828] [DEBUG] debug-file - hvigorfile, resolving Z:\ZIP\hvigorfile.ts
+[2025-08-22T15:03:01.938] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-08-22T15:03:01.938] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-08-22T15:03:01.975] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-08-22T15:03:01.975] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-08-22T15:03:01.977] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-08-22T15:03:01.977] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-08-22T15:03:01.982] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true,
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  }
+} in this build.
+[2025-08-22T15:03:02.010] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-08-22T15:03:02.051] [DEBUG] debug-file - Sdk init in 59 ms 
+[2025-08-22T15:03:02.092] [DEBUG] debug-file - Project task initialization takes 38 ms 
+[2025-08-22T15:03:02.092] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-08-22T15:03:02.092] [DEBUG] debug-file - hvigorfile, no custom plugins were found in Z:\ZIP\hvigorfile.ts
+[2025-08-22T15:03:02.093] [DEBUG] debug-file - hvigorfile, resolve finished Z:\ZIP\hvigorfile.ts
+[2025-08-22T15:03:02.101] [DEBUG] debug-file - hvigorfile, resolving Z:\ZIP\entry\hvigorfile.ts
+[2025-08-22T15:03:02.105] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-08-22T15:03:02.105] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-08-22T15:03:02.129] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-08-22T15:03:02.129] [DEBUG] debug-file - Target 'default' config: {}
+[2025-08-22T15:03:02.131] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-08-22T15:03:02.131] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default",
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "debug"
+}
+[2025-08-22T15:03:02.131] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true,
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "default"
+}
+[2025-08-22T15:03:02.132] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-08-22T15:03:02.132] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default",
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "debug"
+} in this build.
+[2025-08-22T15:03:02.142] [DEBUG] debug-file - Module entry task initialization takes 5 ms 
+[2025-08-22T15:03:02.142] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-08-22T15:03:02.142] [DEBUG] debug-file - hvigorfile, no custom plugins were found in Z:\ZIP\entry\hvigorfile.ts
+[2025-08-22T15:03:02.142] [DEBUG] debug-file - hvigorfile, resolve finished Z:\ZIP\entry\hvigorfile.ts
+[2025-08-22T15:03:02.244] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 99 ms 
+[2025-08-22T15:03:02.247] [DEBUG] debug-file - project has submodules:entry
+[2025-08-22T15:03:02.250] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-08-22T15:03:02.256] [DEBUG] debug-file - load to the disk finished
+[2025-08-22T15:03:02.257] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-08-22T15:03:02.268] [DEBUG] debug-file - Module ZIP Collected Dependency: Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts,Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils,Z:\ZIP\oh_modules\.ohpm\class-transformer@0.5.1\oh_modules\class-transformer
+[2025-08-22T15:03:02.268] [DEBUG] debug-file - Module ZIP's total dependency: 3
+[2025-08-22T15:03:02.270] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-08-22T15:03:02.273] [DEBUG] debug-file - Module entry Collected Dependency: Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts,Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils,Z:\ZIP\oh_modules\.ohpm\class-transformer@0.5.1\oh_modules\class-transformer
+[2025-08-22T15:03:02.274] [DEBUG] debug-file - Module entry's total dependency: 3
+[2025-08-22T15:03:02.280] [DEBUG] debug-file - Configuration phase cost:473 ms 
+[2025-08-22T15:03:02.283] [DEBUG] debug-file - Configuration task cost before running: 529 ms 
+[2025-08-22T15:03:02.288] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.288] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.294] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2025-08-22T15:03:02.300] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 4 ms .
+[2025-08-22T15:03:02.300] [DEBUG] debug-file - entry : default@PreBuild cost memory 0.5147933959960938
+[2025-08-22T15:03:02.302] [INFO] debug-file - UP-TO-DATE :entry:default@PreBuild...  
+[2025-08-22T15:03:02.304] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.304] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.305] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2025-08-22T15:03:02.306] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.308] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.05466461181640625
+[2025-08-22T15:03:02.308] [DEBUG] debug-file - runTaskFromQueue task cost before running: 555 ms 
+[2025-08-22T15:03:02.309] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 4 ms 
+[2025-08-22T15:03:02.312] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.312] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.316] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2025-08-22T15:03:02.317] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.321] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 4 ms .
+[2025-08-22T15:03:02.321] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory -4.093505859375
+[2025-08-22T15:03:02.321] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateMetadata...  
+[2025-08-22T15:03:02.323] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.323] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.324] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2025-08-22T15:03:02.324] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.324] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.324] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.03757476806640625
+[2025-08-22T15:03:02.324] [DEBUG] debug-file - runTaskFromQueue task cost before running: 570 ms 
+[2025-08-22T15:03:02.324] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2025-08-22T15:03:02.326] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.327] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.327] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2025-08-22T15:03:02.330] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.330] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.16265869140625
+[2025-08-22T15:03:02.330] [INFO] debug-file - UP-TO-DATE :entry:default@MergeProfile...  
+[2025-08-22T15:03:02.333] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.333] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.335] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2025-08-22T15:03:02.336] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 2 ms 
+[2025-08-22T15:03:02.337] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 1 ms .
+[2025-08-22T15:03:02.338] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.09651947021484375
+[2025-08-22T15:03:02.338] [INFO] debug-file - UP-TO-DATE :entry:default@CreateBuildProfile...  
+[2025-08-22T15:03:02.340] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.341] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.342] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2025-08-22T15:03:02.343] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.343] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.343] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.0382232666015625
+[2025-08-22T15:03:02.343] [DEBUG] debug-file - runTaskFromQueue task cost before running: 589 ms 
+[2025-08-22T15:03:02.343] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2025-08-22T15:03:02.345] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.346] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.353] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2025-08-22T15:03:02.353] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.354] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.355] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.0763092041015625
+[2025-08-22T15:03:02.355] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+[2025-08-22T15:03:02.360] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.360] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.364] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'Z:\ZIP\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.10851287841796875
+[2025-08-22T15:03:02.367] [DEBUG] debug-file - runTaskFromQueue task cost before running: 614 ms 
+[2025-08-22T15:03:02.368] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 5 ms 
+[2025-08-22T15:03:02.371] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.371] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.373] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2025-08-22T15:03:02.373] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.373] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.373] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.0382232666015625
+[2025-08-22T15:03:02.373] [DEBUG] debug-file - runTaskFromQueue task cost before running: 619 ms 
+[2025-08-22T15:03:02.373] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2025-08-22T15:03:02.376] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.376] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.378] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2025-08-22T15:03:02.384] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 5 ms .
+[2025-08-22T15:03:02.385] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.14125823974609375
+[2025-08-22T15:03:02.387] [INFO] debug-file - UP-TO-DATE :entry:default@MakePackInfo...  
+[2025-08-22T15:03:02.392] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.392] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.393] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2025-08-22T15:03:02.394] [DEBUG] debug-file - File: 'Z:\ZIP\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2025-08-22T15:03:02.394] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - entry:default@SyscapTransform is not up-to-date, since the output file 'Z:\ZIP\entry\build\default\intermediates\syscap\default\rpcid.sc' does not exist.
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.15579986572265625
+[2025-08-22T15:03:02.396] [DEBUG] debug-file - runTaskFromQueue task cost before running: 642 ms 
+[2025-08-22T15:03:02.396] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 3 ms 
+[2025-08-22T15:03:02.399] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.399] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.401] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2025-08-22T15:03:02.404] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.404] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 0.12653350830078125
+[2025-08-22T15:03:02.405] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessProfile...  
+[2025-08-22T15:03:02.409] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.409] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.412] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2025-08-22T15:03:02.417] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 4 ms .
+[2025-08-22T15:03:02.418] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.220611572265625
+[2025-08-22T15:03:02.420] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessRouterMap...  
+[2025-08-22T15:03:02.424] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.424] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.426] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2025-08-22T15:03:02.426] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.426] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.427] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.05301666259765625
+[2025-08-22T15:03:02.427] [DEBUG] debug-file - runTaskFromQueue task cost before running: 673 ms 
+[2025-08-22T15:03:02.428] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 2 ms 
+[2025-08-22T15:03:02.431] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.431] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.433] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2025-08-22T15:03:02.436] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2025-08-22T15:03:02.439] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.439] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.14664459228515625
+[2025-08-22T15:03:02.447] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2025-08-22T15:03:02.449] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.450] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.457] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2025-08-22T15:03:02.496] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 24 ms .
+[2025-08-22T15:03:02.496] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory -5.090667724609375
+[2025-08-22T15:03:02.509] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateLoaderJson...  
+[2025-08-22T15:03:02.512] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.512] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.513] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2025-08-22T15:03:02.525] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 4 ms .
+[2025-08-22T15:03:02.526] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.37579345703125
+[2025-08-22T15:03:02.527] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2025-08-22T15:03:02.532] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.532] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.533] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2025-08-22T15:03:02.538] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2025-08-22T15:03:02.557] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 17 ms .
+[2025-08-22T15:03:02.557] [DEBUG] debug-file - entry : default@CompileResource cost memory 1.119384765625
+[2025-08-22T15:03:02.559] [INFO] debug-file - UP-TO-DATE :entry:default@CompileResource...  
+[2025-08-22T15:03:02.563] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.563] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.570] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2025-08-22T15:03:02.570] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.571] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 1 ms .
+[2025-08-22T15:03:02.572] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.072723388671875
+[2025-08-22T15:03:02.572] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2025-08-22T15:03:02.576] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.576] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.580] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2025-08-22T15:03:02.612] [DEBUG] debug-file - entry:default@CompileArkTS is not up-to-date, since the input file 'Z:\ZIP\entry\src\main\ets' has been changed.
+[2025-08-22T15:03:02.612] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 19 ms .
+[2025-08-22T15:03:02.627] [DEBUG] debug-file - build config:
+[2025-08-22T15:03:02.628] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'Z:\\ZIP\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  watchMode: 'false',
+  aceProfilePath: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader',
+  modulePath: 'Z:\\ZIP\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: true,
+  projectTopDir: 'Z:\\ZIP',
+  compileSdkVersion: 17,
+  compatibleSdkVersion: 17,
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***n',
+  etsLoaderVersion: '5.0.5.165',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'Z:\\ZIP\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: 'fd2119a8ba3a5574a60d2745e60fa04d',
+  externalApiPaths: [
+    'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\hms\\ets'
+  ],
+  compilerTypes: undefined,
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'Z:\\ZIP\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 17,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  buildDir: 'Z:\\ZIP\\entry\\build',
+  deviceTypes: [ 'phone', 'tablet', '2in1' ],
+  useNormalizedOHMUrl: true,
+  pkgContextInfo: {
+    '@ibestservices/ucharts': {
+      packageName: '@ibestservices/ucharts',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.5',
+      entryPath: 'Index',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@q/harmony-utils': {
+      packageName: '@q/harmony-utils',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.1',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.21',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    'class-transformer': {
+      packageName: 'class-transformer',
+      bundleName: '*****',
+      moduleName: '',
+      version: '0.5.1',
+      entryPath: 'esm5/index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: {
+    requestPermissions: [ [Object], [Object], [Object] ],
+    definePermissions: undefined
+  },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: true,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'Z:\\ZIP' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  autoLazyImport: undefined,
+  allowEmptyBundleName: false,
+  singleFileEmit: false,
+  arkCompileCachePath: 'Z:\\ZIP\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule',
+  reExportCheckMode: 'noCheck',
+  aceModuleJsonPath: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '20638f71f05b8b1b287e50fabd479b29',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:17:5.0.5.165:Release',
+  aceModuleRoot: 'Z:\\ZIP\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'Z:\\ZIP\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'Z:\\ZIP\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    '@ibestservices/ucharts': {
+      pkgRoot: 'Z:\\ZIP\\oh_modules\\.ohpm\\@ibestservices+ucharts@1.0.5\\oh_modules\\@ibestservices\\ucharts',
+      pkgName: '@ibestservices/ucharts',
+      sourceRoots: [Array]
+    },
+    '@q/harmony-utils': {
+      pkgRoot: 'Z:\\ZIP\\oh_modules\\.ohpm\\@q+harmony-utils@1.0.1\\oh_modules\\@q\\harmony-utils',
+      pkgName: '@q/harmony-utils',
+      sourceRoots: undefined
+    },
+    entry: {
+      pkgRoot: 'Z:\\ZIP\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'Z:\\ZIP\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry\\src\\ohosTest': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'Z:\\ZIP\\entry',
+      belongProjectPath: 'Z:\\ZIP'
+    },
+    'Z:\\ZIP': {
+      moduleName: 'ZIP',
+      modulePkgPath: 'Z:\\ZIP',
+      belongProjectPath: 'Z:\\ZIP'
+    }
+  },
+  pkgJsonFileHash: 'b186638291941c0e32f002fe37b1263e',
+  allModulePaths: [ 'Z:\\ZIP\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  compileBlockPkg: [ '@ibestservices/ucharts' ],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: 'Z:\\ZIP\\entry\\src\\mock\\mock-config.json5',
+    mockConfigKey2ModuleInfo: {}
+  },
+  copyCodeResourceEnable: true,
+  copyCodeResourceExcludes: [],
+  uiTransformOptimization: false,
+  otherPaths: {
+    '@ibestservices/ucharts/*': [
+      '..\\..\\..\\..\\oh_modules\\.ohpm\\@ibestservices+ucharts@1.0.5\\oh_modules\\@ibestservices\\ucharts\\src\\main\\*'
+    ],
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2025-08-22T15:03:02.628] [DEBUG] debug-file - Compile arkts with external api path: C:\Program Files\Huawei\DevEco Studio\sdk\default\hms\ets
+[2025-08-22T15:03:02.630] [DEBUG] debug-file - default@CompileArkTS work[3] is submitted.
+[2025-08-22T15:03:02.631] [DEBUG] debug-file - default@CompileArkTS work[3] is pushed to ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[13] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[12] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.632] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.633] [DEBUG] debug-file - default@CompileArkTS work[3] has been dispatched to worker[4].
+[2025-08-22T15:03:02.633] [DEBUG] debug-file - default@CompileArkTS work[3] is dispatched.
+[2025-08-22T15:03:02.633] [DEBUG] debug-file - CopyResources startTime: 23824465140700
+[2025-08-22T15:03:02.633] [DEBUG] debug-file - default@CompileArkTS work[4] is submitted.
+[2025-08-22T15:03:02.634] [DEBUG] debug-file - default@CompileArkTS work[4] is pushed to ready queue.
+[2025-08-22T15:03:02.635] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:03:02.635] [DEBUG] debug-file - Create  resident worker with id: 14.
+[2025-08-22T15:03:02.638] [DEBUG] debug-file - default@CompileArkTS work[4] has been dispatched to worker[14].
+[2025-08-22T15:03:02.638] [DEBUG] debug-file - default@CompileArkTS work[4] is dispatched.
+[2025-08-22T15:03:02.638] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 3.0608291625976562
+[2025-08-22T15:03:02.641] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.641] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.646] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2025-08-22T15:03:02.651] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.14974212646484375
+[2025-08-22T15:03:02.651] [DEBUG] debug-file - runTaskFromQueue task cost before running: 898 ms 
+[2025-08-22T15:03:02.651] [INFO] debug-file - Finished :entry:default@BuildJS... after 6 ms 
+[2025-08-22T15:03:02.654] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:02.655] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:02.657] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2025-08-22T15:03:02.658] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:02.660] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 2 ms .
+[2025-08-22T15:03:02.660] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.08600616455078125
+[2025-08-22T15:03:02.661] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2025-08-22T15:03:03.844] [DEBUG] debug-file - worker[14] has one work done.
+[2025-08-22T15:03:03.845] [DEBUG] debug-file - CopyResources is end, endTime: 23825676795700
+[2025-08-22T15:03:03.845] [DEBUG] debug-file - default@CompileArkTS work[4] done.
+[2025-08-22T15:03:03.846] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:03:04.114] [INFO] debug-file - [33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/utils/RouterUtils.ets:10:46
+ Usage of 'ESObject' type is restricted (arkts-limited-esobj)
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/utils/RouterUtils.ets:22:43
+ Usage of 'ESObject' type is restricted (arkts-limited-esobj)
+[39m
+[33mWARN: [33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/StrUtil.ets:217:30
+ 'decodeWithStream' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:165:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:175:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DeviceUtil.ets:182:21
+ To use this API, you need to apply for the permissions: ohos.permission.VIBRATE
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AppUtil.ets:178:24
+ To use this API, you need to apply for the permissions: ohos.permission.PRIVACY_WINDOW
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AppUtil.ets:261:19
+ The system capacity of this api 'setSpecificSystemBarEnabled' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:96:20
+ The system capacity of this api 'isFoldable' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:111:20
+ The system capacity of this api 'getFoldStatus' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:126:20
+ The system capacity of this api 'getFoldDisplayMode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:135:13
+ The system capacity of this api 'on' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/DisplayUtil.ets:144:15
+ The system capacity of this api 'off' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:25:16
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:61:33
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:121:33
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/AuthUtil.ets:136:35
+ To use this API, you need to apply for the permissions: ohos.permission.ACCESS_BIOMETRIC
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:108:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:110:49
+ 'save' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:117:43
+ 'PhotoSaveOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:119:49
+ 'save' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PickerUtil.ets:256:107
+ To use this API, you need to apply for the permissions: ohos.permission.READ_IMAGEVIDEO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:22:23
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:29:23
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:37:32
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:38:44
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:51:32
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:52:44
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:62:33
+ To use this API, you need to apply for the permissions: ohos.permission.GET_WIFI_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/NetworkUtil.ets:87:31
+ To use this API, you need to apply for the permissions: ohos.permission.GET_NETWORK_INFO
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:61:24
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:78:36
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:89:26
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:109:26
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:125:28
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:128:30
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/LocationUtil.ets:130:30
+ To use this API, you need to apply for the permissions: ohos.permission.APPROXIMATELY_LOCATION
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PasteboardUtil.ets:50:49
+ To use this API, you need to apply for the permissions: ohos.permission.READ_PASTEBOARD
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/PasteboardUtil.ets:84:55
+ To use this API, you need to apply for the permissions: ohos.permission.READ_PASTEBOARD
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:31
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:40
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:30:49
+ The system capacity of this api 'ALL' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:32:12
+ The system capacity of this api 'scanBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:32:24
+ The system capacity of this api 'startScanForResult' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:29
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:38
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:51:47
+ The system capacity of this api 'QR_CODE' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:53:12
+ The system capacity of this api 'generateBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:53:28
+ The system capacity of this api 'createBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:64:36
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:65:37
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:67:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:68:36
+ 'select' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:31
+ The system capacity of this api 'scanCore' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:40
+ The system capacity of this api 'ScanType' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:93:49
+ The system capacity of this api 'ALL' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:95:12
+ The system capacity of this api 'detectBarcode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ScanUtil.ets:95:26
+ The system capacity of this api 'decode' is not supported on all devices
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ImageUtil.ets:186:24
+ 'packing' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/ImageUtil.ets:203:24
+ 'packing' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/oh_modules/.ohpm/@q+harmony-utils@1.0.1/oh_modules/@q/harmony-utils/src/main/ets/utils/WindowUtil.ets:38:38
+ To use this API, you need to apply for the permissions: ohos.permission.SYSTEM_FLOAT_WINDOW
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:66:34
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:67:33
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:69:38
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:70:40
+ 'select' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:84:43
+ 'PhotoSelectOptions' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:85:42
+ 'PhotoViewMIMETypes' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:87:36
+ 'PhotoViewPicker' has been deprecated.
+[39m
+[33mWARN: [33mArkTS:WARN File: Z:/ZIP/entry/src/main/ets/views/PhotoView.ets:88:38
+ 'select' has been deprecated.
+[39m
+
+[2025-08-22T15:03:04.115] [DEBUG] debug-file - Ark compile task finished.finished time is 23825946593900
+[2025-08-22T15:03:04.116] [DEBUG] debug-file - worker[4] has one work done.
+[2025-08-22T15:03:04.123] [DEBUG] debug-file - default@CompileArkTS work[3] done.
+[2025-08-22T15:03:04.123] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2025-08-22T15:03:04.126] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 1 s 535 ms 
+[2025-08-22T15:03:04.129] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:04.129] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:04.131] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2025-08-22T15:03:04.131] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2025-08-22T15:03:04.132] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 1 ms .
+[2025-08-22T15:03:04.132] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.071319580078125
+[2025-08-22T15:03:04.132] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgModuleJson...  
+[2025-08-22T15:03:04.135] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:04.135] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:04.144] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2025-08-22T15:03:04.155] [DEBUG] debug-file - entry:default@PackageHap is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets' has been changed.
+[2025-08-22T15:03:04.155] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 8 ms .
+[2025-08-22T15:03:04.155] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:04.155] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:04.157] [DEBUG] debug-file - Use tool [C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'C:\\Program Files\\Huawei\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'Z:\\ZIP\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'Z:\\ZIP\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--ets-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  '--pkg-context-path',
+  'Z:\\ZIP\\entry\\build\\default\\intermediates\\loader\\default\\pkgContextInfo.json'
+]
+[2025-08-22T15:03:04.159] [DEBUG] debug-file - default@PackageHap work[5] is submitted.
+[2025-08-22T15:03:04.161] [DEBUG] debug-file - default@PackageHap work[5] is pushed to ready queue.
+[2025-08-22T15:03:04.161] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-08-22T15:03:04.161] [DEBUG] debug-file - default@PackageHap work[5] has been dispatched to worker[14].
+[2025-08-22T15:03:04.161] [DEBUG] debug-file - default@PackageHap work[5] is dispatched.
+[2025-08-22T15:03:04.168] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.973297119140625
+[2025-08-22T15:03:04.294] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 642183168,
+  heapTotal: 76013568,
+  heapUsed: 54710520,
+  external: 2684578,
+  arrayBuffers: 632276
+} os memoryUsage :13.818904876708984
+[2025-08-22T15:03:04.814] [DEBUG] debug-file - worker[14] has one work done.
+[2025-08-22T15:03:04.814] [DEBUG] debug-file - default@PackageHap work[5] done.
+[2025-08-22T15:03:04.815] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-08-22T15:03:04.816] [INFO] debug-file - Finished :entry:default@PackageHap... after 548 ms 
+[2025-08-22T15:03:04.818] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:04.819] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:04.821] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2025-08-22T15:03:04.823] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the input file 'Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap' has been changed.
+[2025-08-22T15:03:04.823] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 2 ms .
+[2025-08-22T15:03:04.823] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:04.823] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:04.881] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"verify profile success"}
+[2025-08-22T15:03:04.888] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-08-22T15:03:05.058] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"sign app success"}
+[2025-08-22T15:03:05.060] [DEBUG] debug-file - entry : default@SignHap cost memory 1.06964111328125
+[2025-08-22T15:03:05.060] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 306 ms 
+[2025-08-22T15:03:05.061] [INFO] debug-file - Finished :entry:default@SignHap... after 239 ms 
+[2025-08-22T15:03:05.063] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:05.063] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:05.065] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2025-08-22T15:03:05.069] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-08-22T15:03:05.069] [DEBUG] debug-file - jsonObjWithoutParam {"name":"entry","version":"1.0.0","description":"Please describe the basic information.","main":"","author":"","license":"","dependencies":{}} at undefined
+[2025-08-22T15:03:05.069] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.19440460205078125
+[2025-08-22T15:03:05.069] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 315 ms 
+[2025-08-22T15:03:05.069] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 5 ms 
+[2025-08-22T15:03:05.071] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2025-08-22T15:03:05.072] [DEBUG] debug-file - entry : assembleHap cost memory 0.0137481689453125
+[2025-08-22T15:03:05.072] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 318 ms 
+[2025-08-22T15:03:05.072] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2025-08-22T15:03:05.089] [DEBUG] debug-file - BUILD SUCCESSFUL in 3 s 335 ms 
+[2025-08-22T15:03:05.090] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@PreBuild is up-to-date.
+[2025-08-22T15:03:05.090] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:Z:\ZIP\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2025-08-22T15:03:05.091] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2025-08-22T15:03:05.091] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateMetadata is up-to-date.
+[2025-08-22T15:03:05.091] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MergeProfile is up-to-date.
+[2025-08-22T15:03:05.091] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2025-08-22T15:03:05.091] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgContextInfo is up-to-date.
+[2025-08-22T15:03:05.092] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:Z:\ZIP\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2025-08-22T15:03:05.092] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2025-08-22T15:03:05.092] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MakePackInfo is up-to-date.
+[2025-08-22T15:03:05.092] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2025-08-22T15:03:05.092] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2025-08-22T15:03:05.093] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:Z:\ZIP\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:2 ms .
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessProfile is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessRouterMap is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateLoaderJson is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CompileResource is up-to-date.
+[2025-08-22T15:03:05.094] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2025-08-22T15:03:05.097] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-08-22T15:03:05.097] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\Index.ets cache by regenerate.
+[2025-08-22T15:03:05.097] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts\src\main\ets cache by regenerate.
+[2025-08-22T15:03:05.101] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\src\main\ets cache by regenerate.
+[2025-08-22T15:03:05.106] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\rawfile cache by regenerate.
+[2025-08-22T15:03:05.106] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-08-22T15:03:05.107] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-08-22T15:03:05.107] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-08-22T15:03:05.108] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\src\main\ets cache from map.
+[2025-08-22T15:03:05.108] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:03:05.108] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-08-22T15:03:05.108] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:Z:\ZIP\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-08-22T15:03:05.109] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets cache.
+[2025-08-22T15:03:05.109] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:15 ms .
+[2025-08-22T15:03:05.111] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-08-22T15:03:05.111] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils\Index.ets cache by regenerate.
+[2025-08-22T15:03:05.112] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\rawfile cache by regenerate.
+[2025-08-22T15:03:05.112] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-08-22T15:03:05.113] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-08-22T15:03:05.113] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-08-22T15:03:05.113] [DEBUG] debug-file - Update task entry:default@BuildJS input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:03:05.113] [DEBUG] debug-file - Update task entry:default@BuildJS output file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\js cache.
+[2025-08-22T15:03:05.114] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:5 ms .
+[2025-08-22T15:03:05.114] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2025-08-22T15:03:05.114] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgModuleJson is up-to-date.
+[2025-08-22T15:03:05.115] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-08-22T15:03:05.115] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-08-22T15:03:05.115] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2025-08-22T15:03:05.118] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2025-08-22T15:03:05.118] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2025-08-22T15:03:05.119] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets cache from map.
+[2025-08-22T15:03:05.119] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-08-22T15:03:05.119] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-08-22T15:03:05.119] [DEBUG] debug-file - Update task entry:default@PackageHap input file:Z:\ZIP\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-08-22T15:03:05.120] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2025-08-22T15:03:05.120] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2025-08-22T15:03:05.121] [DEBUG] debug-file - Update task entry:default@PackageHap output file:Z:\ZIP\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2025-08-22T15:03:05.121] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:8 ms .
+[2025-08-22T15:03:05.121] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.cer cache by regenerate.
+[2025-08-22T15:03:05.122] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p7b cache by regenerate.
+[2025-08-22T15:03:05.123] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\Administrator\.ohos\config\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p12 cache by regenerate.
+[2025-08-22T15:03:05.123] [DEBUG] debug-file - Update task entry:default@SignHap input file:Z:\ZIP\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2025-08-22T15:03:05.123] [DEBUG] debug-file - Update task entry:default@SignHap output file:Z:\ZIP\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2025-08-22T15:03:05.124] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:3 ms .
+[2025-08-22T15:03:05.126] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:Z:\ZIP\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-08-22T15:03:05.127] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:Z:\ZIP\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-08-22T15:03:05.127] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:Z:\ZIP\entry\build\default\outputs\default\symbol cache.
+[2025-08-22T15:03:05.127] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:4 ms .
+[2025-08-22T15:03:05.157] [DEBUG] debug-file - Cleanup worker 14.
+[2025-08-22T15:03:05.158] [DEBUG] debug-file - Worker 14 has been cleaned up.
+[2025-08-22T15:03:05.158] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-08-22T15:03:05.158] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-08-22T15:03:05.159] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-08-22T15:03:05.160] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-08-22T15:03:05.167] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-08-22T15:03:05.168] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-08-22T15:03:05.168] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-08-22T15:03:05.168] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-08-22T15:03:05.169] [DEBUG] debug-file - worker[14] exits with exit code 1.
+[2025-08-22T15:15:08.265] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-08-22T15:15:08.914] [DEBUG] debug-file - Hvigor init with startParameters:{
   hvigorfileTypeCheck: false,
   parallelExecution: true,
   incrementalExecution: true,
   printStackTrace: false,
   daemon: false,
   analyze: 0,
-  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
-  optimizationStrategy: 'memory',
-  hotCompile: undefined,
-  hotReloadBuild: undefined
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
 }
-[2025-08-22T14:30:11.795] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: appTasks], plugins: [] } }
-[2025-08-22T14:30:11.897] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
-[2025-08-22T14:30:11.895] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
-[2025-08-22T14:30:11.903] [DEBUG] debug-file - Start recording SDK configuration permission data.
-[2025-08-22T14:30:11.933] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
-[2025-08-22T14:30:11.943] [DEBUG] debug-file - Start to initialize dependency information.
-[2025-08-22T14:30:11.923] [DEBUG] debug-file - Project task initialization takes 2 ms 
-[2025-08-22T14:30:11.967] [DEBUG] debug-file - entry : clean cost memory 1.8895187377929688
-[2025-08-22T14:30:11.937] [DEBUG] debug-file - project has submodules:entry
-[2025-08-22T14:30:11.022] [DEBUG] debug-file - env: hvigor-config.json5 content = {
-  modelVersion: '5.1.1',
+[2025-08-22T15:15:08.954] [DEBUG] debug-file - hvigorfile, resolving E:\File\hvigorfile.ts
+[2025-08-22T15:15:11.309] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: appTasks], plugins: [] } }
+[2025-08-22T15:15:11.585] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-08-22T15:15:11.595] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true,
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  }
+} in this build.
+[2025-08-22T15:15:11.613] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-08-22T15:15:11.620] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-08-22T15:15:11.635] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-08-22T15:15:11.675] [DEBUG] debug-file - Sdk init in 68 ms 
+[2025-08-22T15:15:11.743] [DEBUG] debug-file - Project task initialization takes 62 ms 
+[2025-08-22T15:15:11.767] [DEBUG] debug-file - hvigorfile, resolving E:\File\entry\hvigorfile.ts
+[2025-08-22T15:15:11.803] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-08-22T15:15:11.817] [DEBUG] debug-file - Module entry task initialization takes 6 ms 
+[2025-08-22T15:15:11.824] [DEBUG] debug-file - project has submodules:entry
+[2025-08-22T15:15:11.875] [DEBUG] debug-file - Configuration task cost before running: 2 s 987 ms 
+[2025-08-22T15:15:11.898] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default",
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "debug"
+} in this build.
+[2025-08-22T15:15:08.268] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '5.0.5',
   dependencies: {},
   execution: {},
   logging: {},
   debugging: {},
   nodeOptions: {}
 }
-[2025-08-22T14:30:11.193] [DEBUG] debug-file - Since current hvigor version 5.19.6 differs from last hvigor version 
-      undefined, delete file-cache.json and task-cache.json.
-[2025-08-22T14:30:11.795] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: appTasks]
-[2025-08-22T14:30:11.902] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
-[2025-08-22T14:30:11.896] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
-[2025-08-22T14:30:11.920] [DEBUG] debug-file - Sdk init in 19 ms 
-[2025-08-22T14:30:11.944] [DEBUG] debug-file - Module entry Collected Dependency: /Users/machenchen/workSpace/File/oh_modules/.ohpm/@pura+harmony-utils@1.3.6/oh_modules/@pura/harmony-utils,/Users/machenchen/workSpace/File/oh_modules/.ohpm/ohpm_king_custom_navtion@1.2.2/oh_modules/ohpm_king_custom_navtion
-[2025-08-22T14:30:11.923] [DEBUG] debug-file - hvigorfile, binding custom plugins []
-[2025-08-22T14:30:11.967] [DEBUG] debug-file - runTaskFromQueue task cost before running: 778 ms 
-[2025-08-22T14:30:11.937] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
-[2025-08-22T14:30:11.975] [DEBUG] debug-file - Create  resident worker with id: 0.
-[2025-08-22T14:30:11.933] [DEBUG] debug-file - Target 'default' config initialized
-[2025-08-22T14:30:11.022] [DEBUG] debug-file - env: daemon=false
-[2025-08-22T14:30:11.193] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
-[2025-08-22T14:30:11.903] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
-[2025-08-22T14:30:11.896] [DEBUG] debug-file - Product 'default' build option initialized
-[2025-08-22T14:30:11.944] [DEBUG] debug-file - Module entry's total dependency: 2
-[2025-08-22T14:30:11.923] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Users/machenchen/workSpace/File/hvigorfile.ts
-[2025-08-22T14:30:11.968] [INFO] debug-file - Finished :entry:clean... after 20 ms 
-[2025-08-22T14:30:11.938] [DEBUG] debug-file - load to the disk finished
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Create  resident worker with id: 1.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Target 'ohosTest' config initialized
-[2025-08-22T14:30:11.022] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--max-semi-space-size=16,--expose-gc
-[2025-08-22T14:30:11.193] [DEBUG] debug-file - hvigorfile, resolving /Users/machenchen/workSpace/File/hvigorfile.ts
-[2025-08-22T14:30:11.896] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
-[2025-08-22T14:30:11.946] [DEBUG] debug-file - Configuration phase cost:753 ms 
-[2025-08-22T14:30:11.923] [DEBUG] debug-file - hvigorfile, resolve finished /Users/machenchen/workSpace/File/hvigorfile.ts
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - Executing task ::clean
-[2025-08-22T14:30:11.938] [DEBUG] debug-file - Start to initialize dependency information.
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Current worker pool is stopped or closed.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
-[2025-08-22T14:30:11.947] [DEBUG] debug-file - Configuration task cost before running: 757 ms 
-[2025-08-22T14:30:11.923] [DEBUG] debug-file - hvigorfile, resolving /Users/machenchen/workSpace/File/entry/hvigorfile.ts
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - clean: Worker pool is inactive.
-[2025-08-22T14:30:11.943] [DEBUG] debug-file - Module File Collected Dependency: /Users/machenchen/workSpace/File/oh_modules/.ohpm/@pura+harmony-utils@1.3.6/oh_modules/@pura/harmony-utils,/Users/machenchen/workSpace/File/oh_modules/.ohpm/ohpm_king_custom_navtion@1.2.2/oh_modules/ohpm_king_custom_navtion
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Clear worker 0.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
-[2025-08-22T14:30:11.947] [DEBUG] debug-file - Executing task :entry:clean
-[2025-08-22T14:30:11.926] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: hapTasks], plugins: [] } }
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - File : clean cost memory 0.018951416015625
-[2025-08-22T14:30:11.943] [DEBUG] debug-file - Module File's total dependency: 2
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Worker 0 has been cleared.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
-[2025-08-22T14:30:11.947] [DEBUG] debug-file - clean: Worker pool is inactive.
-[2025-08-22T14:30:11.926] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: hapTasks]
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - runTaskFromQueue task cost before running: 778 ms 
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Current idle worker size: 1.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
-[2025-08-22T14:30:11.927] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
-Require stack:
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
-- /Users/machenchen/workSpace/File/hvigorfile.ts
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/cli/main/cli.js
-- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/bin/hvigor.js
-[2025-08-22T14:30:11.968] [INFO] debug-file - Finished ::clean... after 1 ms 
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Current busy worker size: 0.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Target 'default' config initialized
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - Executing task :entry:init
-[2025-08-22T14:30:11.976] [DEBUG] debug-file - Clear worker 1.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Target 'ohosTest' config initialized
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - entry : init cost memory 0.01267242431640625
-[2025-08-22T14:30:11.977] [DEBUG] debug-file - Worker 1 has been cleared.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - runTaskFromQueue task cost before running: 779 ms 
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
-[2025-08-22T14:30:11.968] [INFO] debug-file - Finished :entry:init... after 1 ms 
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
-[2025-08-22T14:30:11.977] [DEBUG] debug-file - Current idle worker size: 0.
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - Executing task ::init
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
-[2025-08-22T14:30:11.977] [DEBUG] debug-file - Current busy worker size: 0.
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - File : init cost memory 0.01145172119140625
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Target 'default' config initialized
-[2025-08-22T14:30:11.977] [DEBUG] debug-file - hvigor build process will be closed.
-[2025-08-22T14:30:11.968] [DEBUG] debug-file - runTaskFromQueue task cost before running: 779 ms 
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Target 'ohosTest' config initialized
-[2025-08-22T14:30:11.980] [DEBUG] debug-file - worker[0] exits with exit code 0.
-[2025-08-22T14:30:11.968] [INFO] debug-file - Finished ::init... after 1 ms 
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
-[2025-08-22T14:30:11.980] [DEBUG] debug-file - worker[1] exits with exit code 0.
-[2025-08-22T14:30:11.969] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
-[2025-08-22T14:30:11.981] [DEBUG] debug-file - Current worker pool is terminated.
-[2025-08-22T14:30:11.969] [DEBUG] debug-file - Obtain build option for module 'entry' target 'ohosTest'in this build.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
-[2025-08-22T14:30:11.974] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
-[2025-08-22T14:30:11.934] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
-[2025-08-22T14:30:11.974] [DEBUG] debug-file - Worker pool is initialized with config:  {
+[2025-08-22T15:15:11.919] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-08-22T15:15:08.921] [DEBUG] debug-file - Cache service initialization finished in 7 ms 
+[2025-08-22T15:15:11.309] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: appTasks]
+[2025-08-22T15:15:11.586] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-08-22T15:15:11.744] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-08-22T15:15:11.776] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: hapTasks], plugins: [] } }
+[2025-08-22T15:15:11.804] [DEBUG] debug-file - Target 'default' config: {}
+[2025-08-22T15:15:11.818] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-08-22T15:15:11.826] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-08-22T15:15:11.875] [DEBUG] debug-file - Executing task :entry:init
+[2025-08-22T15:15:11.904] [DEBUG] debug-file - Module 'entry' target 'ohosTest' using build option: {
+  "debuggable": true,
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "default"
+} in this build.
+[2025-08-22T15:15:08.271] [DEBUG] debug-file - env: daemon=false
+[2025-08-22T15:15:11.922] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-08-22T15:15:11.586] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-08-22T15:15:11.744] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\File\hvigorfile.ts
+[2025-08-22T15:15:11.776] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: hapTasks]
+[2025-08-22T15:15:11.805] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-08-22T15:15:11.818] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\File\entry\hvigorfile.ts
+[2025-08-22T15:15:11.834] [DEBUG] debug-file - load to the disk finished
+[2025-08-22T15:15:11.876] [DEBUG] debug-file - entry : init cost memory 0.01174163818359375
+[2025-08-22T15:15:11.916] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-08-22T15:15:08.271] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--expose-gc
+[2025-08-22T15:15:11.927] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2025-08-22T15:15:11.586] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-08-22T15:15:11.744] [DEBUG] debug-file - hvigorfile, resolve finished E:\File\hvigorfile.ts
+[2025-08-22T15:15:11.806] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default",
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "debug"
+}
+[2025-08-22T15:15:11.818] [DEBUG] debug-file - hvigorfile, resolve finished E:\File\entry\hvigorfile.ts
+[2025-08-22T15:15:11.836] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-08-22T15:15:11.876] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 988 ms 
+[2025-08-22T15:15:11.916] [DEBUG] debug-file - Worker pool is initialized with config:  {
   minPoolNum: 2,
   maxPoolNum: undefined,
   maxCoreSize: undefined,
   cacheCapacity: undefined,
   cacheTtl: undefined
 }
-[2025-08-22T14:30:11.936] [DEBUG] debug-file - Module entry task initialization takes 2 ms 
-[2025-08-22T14:30:11.936] [DEBUG] debug-file - hvigorfile, binding custom plugins []
-[2025-08-22T14:30:11.936] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Users/machenchen/workSpace/File/entry/hvigorfile.ts
-[2025-08-22T14:30:11.936] [DEBUG] debug-file - hvigorfile, resolve finished /Users/machenchen/workSpace/File/entry/hvigorfile.ts
+[2025-08-22T15:15:11.927] [DEBUG] debug-file - Clear worker 0.
+[2025-08-22T15:15:11.806] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true,
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "default"
+}
+[2025-08-22T15:15:11.859] [DEBUG] debug-file - Module File Collected Dependency: E:\File\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts,E:\File\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils,E:\File\oh_modules\.ohpm\class-transformer@0.5.1\oh_modules\class-transformer
+[2025-08-22T15:15:11.877] [INFO] debug-file - Finished :entry:init... after 1 ms 
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Worker 0 has been cleared.
+[2025-08-22T15:15:11.859] [DEBUG] debug-file - Module File's total dependency: 3
+[2025-08-22T15:15:11.806] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-08-22T15:15:11.877] [DEBUG] debug-file - Executing task ::init
+[2025-08-22T15:15:11.860] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-08-22T15:15:11.806] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default",
+  "strictMode": {
+    "caseSensitiveCheck": true,
+    "useNormalizedOHMUrl": true
+  },
+  "name": "debug"
+} in this build.
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-08-22T15:15:11.877] [DEBUG] debug-file - File : init cost memory 0.008880615234375
+[2025-08-22T15:15:11.864] [DEBUG] debug-file - Module entry Collected Dependency: E:\File\oh_modules\.ohpm\@ibestservices+ucharts@1.0.5\oh_modules\@ibestservices\ucharts,E:\File\oh_modules\.ohpm\@q+harmony-utils@1.0.1\oh_modules\@q\harmony-utils,E:\File\oh_modules\.ohpm\class-transformer@0.5.1\oh_modules\class-transformer
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Clear worker 1.
+[2025-08-22T15:15:11.877] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 990 ms 
+[2025-08-22T15:15:11.864] [DEBUG] debug-file - Module entry's total dependency: 3
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Worker 1 has been cleared.
+[2025-08-22T15:15:11.878] [INFO] debug-file - Finished ::init... after 1 ms 
+[2025-08-22T15:15:11.871] [DEBUG] debug-file - Configuration phase cost:2 s 939 ms 
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-08-22T15:15:11.928] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-08-22T15:15:11.929] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-08-22T15:15:11.937] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-08-22T15:15:11.938] [DEBUG] debug-file - worker[1] exits with exit code 0.
+[2025-08-22T15:15:11.938] [DEBUG] debug-file - Current worker pool is terminated.

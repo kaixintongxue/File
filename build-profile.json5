@@ -5,13 +5,13 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "certpath": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.cer",
+          "certpath": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.cer",
           "keyAlias": "debugKey",
-          "keyPassword": "0000001BBFE2935313AA19138831D40D72DF7B23B7E19192C7BAC13A2D60577EC2AAED8BCA1AD213D0CDE4",
-          "profile": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.p7b",
+          "keyPassword": "0000001B57267F5A352A1F8A3DF55B2B53C3A09D28652059FD2A0C06147A0EFBA356C5021D89BC42679B3F",
+          "profile": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p7b",
           "signAlg": "SHA256withECDSA",
-          "storeFile": "/Users/machenchen/.ohos/config/default_P2P_nuV9hohFX4B998f-20VMYzKBlZ7GbpnMYyBoNKVXZ4o=.p12",
-          "storePassword": "0000001B8EEC4CAF327807B9FB294B248D056A275A41B2B1D38A6EB0CAB83CB35732F1CEFD48685C99B158"
+          "storeFile": "C:\\Users\\Administrator\\.ohos\\config\\default_ZIP_m-_hb7pMqPg2DmOn2zxos0FW4KpQYvi3JtnVAFN8fZM=.p12",
+          "storePassword": "0000001BC672F8764D07D6949608D26FFDAC8B23860F4CCA24013A8CA7015D081DBFD7D101896C51AF784C"
         }
       }
     ],
@@ -19,8 +19,8 @@
       {
         "name": "default",
         "signingConfig": "default",
-        "targetSdkVersion": "5.1.1(19)",
-        "compatibleSdkVersion": "5.0.3(15)",
+        "targetSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersion": "5.0.5(17)",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {

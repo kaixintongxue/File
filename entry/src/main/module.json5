@@ -6,61 +6,38 @@
     "mainElement": "EntryAbility",
     "deviceTypes": [
       "phone",
-      "tablet"
-    ],
-    "requestPermissions": [
-      { "name": "ohos.permission.INTERNET" },
-      { "name": "ohos.permission.DISCOVER_BLUETOOTH" },
-      {
-        "name": "ohos.permission.LOCATION",
-        "reason":"$string:location",
-        "usedScene": {"abilities": ["EntryAbility"]}
-      },
-      {
-        "name": "ohos.permission.DISTRIBUTED_DATASYNC" ,
-        "reason":"$string:find",
-        "usedScene": {"abilities": ["EntryAbility"]}
-      },
-      {
-        "name": "ohos.permission.GET_WIFI_INFO",
-        "reason": "$string:wifi_info",
-        "usedScene": {"abilities": ["EntryAbility"]}
-      },
-      {
-        "name": "ohos.permission.SET_WIFI_INFO",
-        "reason": "$string:wifi_set",
-        "usedScene": {"abilities": ["EntryAbility"]}
-      },
-      {
-        "name": "ohos.permission.GET_NETWORK_INFO"
-      },
-      {
-        "name": 'ohos.permission.READ_MEDIA',
-        "reason": '$string:read_media',
-        "usedScene": {
-          "abilities": [
-            "FormAbility"
-          ],  "when": "inuse"
-        }
-      },
-      {
-        "name": 'ohos.permission.WRITE_MEDIA',
-        "reason": '$string:write_media',
-        "usedScene": {
-          "abilities": [
-            "FormAbility"
-          ],  "when": "inuse"
-        }
-      }
-//      { "name": "ohos.permission.FILE_ACCESS_MANAGER" },
-
-//      {
-//        "name": "ohos.permission.GET_WIFI_LOCAL_MAC"
-//      }
+      "tablet",
+      "2in1"
     ],
     "deliveryWithInstall": true,
     "installationFree": false,
     "pages": "$profile:main_pages",
+    "requestPermissions": [
+      {
+        "name": 'ohos.permission.READ_MEDIA',
+        "reason": '$string:app_name',
+        "usedScene": {
+          "abilities": [
+            "FormAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": 'ohos.permission.WRITE_MEDIA',
+        "reason": '$string:app_name',
+        "usedScene": {
+          "abilities": [
+            "FormAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+
+      {
+        "name": "ohos.permission.INTERNET"
+      }
+    ],
     "abilities": [
       {
         "name": "EntryAbility",
@@ -68,7 +45,7 @@
         "description": "$string:EntryAbility_desc",
         "icon": "$media:layered_image",
         "label": "$string:EntryAbility_label",
-        "startWindowIcon": "$media:startIcon",
+        "startWindowIcon": "$media:drop",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
         "skills": [
@@ -77,7 +54,7 @@
               "entity.system.home"
             ],
             "actions": [
-              "ohos.want.action.home"
+              "action.system.home"
             ]
           }
         ]
@@ -94,7 +71,7 @@
             "name": "ohos.extension.backup",
             "resource": "$profile:backup_config"
           }
-        ],
+        ]
       }
     ]
   }

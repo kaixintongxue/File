@@ -12,7 +12,7 @@ export class GetDocumentSize {
       const file = fs.openSync(sandboxPath, fs.OpenMode.READ_ONLY);
       const stat = fs.statSync(sandboxPath); // 获取文件状态信息
       fs.closeSync(file.fd);
-      return Number((String(stat.size).replace(/(\.\d{2})\d*/, "$1")));
+      return Number((String(stat.size / 1000 / 1000).replace(/(\.\d{2})\d*/, "$1")));
     } catch (err) {
       console.error(`获取文件大小失败: ${err.code}, ${err.message}`);
       return 0;
@@ -28,7 +28,7 @@ export class GetDocumentSize {
       const file = fs.openSync(sandboxPath, fs.OpenMode.READ_ONLY);
       const stat = fs.statSync(sandboxPath); // 获取文件状态信息
       fs.closeSync(file.fd);
-      return Number((String(stat.size).replace(/(\.\d{2})\d*/, "$1")));
+      return Number((String(stat.size / 1000 / 1000).replace(/(\.\d{2})\d*/, "$1")));
     } catch (err) {
       console.error(`获取文件大小失败: ${err.code}, ${err.message}`);
       return 0;
@@ -44,7 +44,7 @@ export class GetDocumentSize {
       const file = fs.openSync(sandboxPath, fs.OpenMode.READ_ONLY);
       const stat = fs.statSync(sandboxPath); // 获取文件状态信息
       fs.closeSync(file.fd);
-      return Number((String(stat.size).replace(/(\.\d{2})\d*/, "$1")));
+      return Number((String(stat.size / 1000 / 1000).replace(/(\.\d{2})\d*/, "$1")));
     } catch (err) {
       console.error(`获取文件大小失败: ${err.code}, ${err.message}`);
       return 0;
@@ -60,7 +60,7 @@ export class GetDocumentSize {
       const file = fs.openSync(sandboxPath, fs.OpenMode.READ_ONLY);
       const stat = fs.statSync(sandboxPath); // 获取文件状态信息
       fs.closeSync(file.fd);
-      return Number((String(stat.size).replace(/(\.\d{2})\d*/, "$1")));
+      return Number((String(stat.size / 1000 / 1000).replace(/(\.\d{2})\d*/, "$1")));
     } catch (err) {
       console.error(`获取文件大小失败: ${err.code}, ${err.message}`);
       return 0;
